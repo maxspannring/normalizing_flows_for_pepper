@@ -1,0 +1,11 @@
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Don't commit outputs/large data
+*.out
+data/
+results/
+*.pkl
+*.csv
+*.h5
