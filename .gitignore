@@ -9,3 +9,5 @@ results/
 *.pkl
 *.csv
 *.h5
+*.png
+
